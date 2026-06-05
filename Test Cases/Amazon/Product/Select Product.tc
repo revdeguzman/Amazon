@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Select Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ec2c9e6d-701d-4927-a91e-1458c23338fb</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e04866be-525e-49dd-b042-ea47ac049ec9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e04866be-525e-49dd-b042-ea47ac049ec9</id>
+      <masked>false</masked>
+      <name>SelectedProduct</name>
+   </variable>
+</TestCaseEntity>

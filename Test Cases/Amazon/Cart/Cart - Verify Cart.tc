@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Cart - Verify Cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba34b798-2a66-4408-b144-82c9324f304d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f06dd192-476c-4a63-b713-2423fc167628</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>f06dd192-476c-4a63-b713-2423fc167628</id>
+      <masked>false</masked>
+      <name>SelectedProduct</name>
+   </variable>
+</TestCaseEntity>
